@@ -1,1 +1,3 @@
 Fecha: 27/11/2026 | === VENTAS ===
+Fecha: 28/11/2026 | Sabor: fresa | Precio: $32
+Fecha: 28/11/2026 | Sabor: oreo | Precio: $38
