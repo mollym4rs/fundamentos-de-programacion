@@ -1,7 +1,7 @@
-Fecha: 27/11/2026
+Fecha: 2/12/2026
 vainilla-chocolate,20,35
 mango,20,32
 limon,20,30
 fresa-crema,20,35
-oreo,20,38
+oreo,19,38
 fresa,20,32
